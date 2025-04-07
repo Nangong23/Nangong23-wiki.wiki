@@ -1,1 +1,1 @@
-Welcome to the Nangong23-wiki wiki!
+Welcome to the Nangong23 wiki!
