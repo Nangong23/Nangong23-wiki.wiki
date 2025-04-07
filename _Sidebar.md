@@ -2,7 +2,7 @@
 - [首页](Home)
 - [编程语言](Tutorial)
   - [Python](Python)
-    - [Python's syntax and features](Python's syntax and features)
+    - [Syntax and features](Syntax and features)
       - [Interpreter](Interpreter)
   - [JAVA](java)
   - [Lua](lua)
